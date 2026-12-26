@@ -1,0 +1,218 @@
+{
+  "kd_convnext_atto_hub_3.6M": {
+    "model": "kd_convnext_atto_hub_3.6M",
+    "efficiency": {
+      "params_m": 3.62,
+      "gmacs": 0.5529,
+      "latency_b1_ms": 8.88,
+      "latency_b32_ms": 13.84,
+      "throughput_b32_fps": 2311.5,
+      "peak_vram_b32_mb": 215.2,
+      "ckpt_mb": 13.88
+    },
+    "clean_no_tta": {
+      "ds2_binary_acc": 0.7922,
+      "ds2_binary_auc": 0.8448,
+      "ds2_subtype6_acc": 0.74,
+      "ds2_subtype6_f1": 0.744,
+      "n_errors": 214
+    },
+    "xai_faithfulness": {
+      "insertion_auc_cam": 0.6448,
+      "insertion_auc_random": 0.4777,
+      "insertion_gain": 0.1671,
+      "deletion_auc_cam": 0.3815,
+      "deletion_auc_random": 0.4847,
+      "deletion_drop": 0.1032,
+      "top_confusion_pairs": [
+        {
+          "true": "OLP",
+          "pred": "Cancer",
+          "count": 40
+        },
+        {
+          "true": "Cancer",
+          "pred": "OLP",
+          "count": 30
+        },
+        {
+          "true": "Gum",
+          "pred": "Cancer",
+          "count": 27
+        },
+        {
+          "true": "CaS",
+          "pred": "Cancer",
+          "count": 23
+        },
+        {
+          "true": "OT",
+          "pred": "Cancer",
+          "count": 15
+        }
+      ]
+    },
+    "corruption_robustness": {
+      "clean_L0": {
+        "subtype6_acc": 0.74,
+        "binary_ds2_acc": 0.7922
+      },
+      "gaussian_blur_L1": {
+        "subtype6_acc": 0.7193,
+        "binary_ds2_acc": 0.7971
+      },
+      "gaussian_blur_L3": {
+        "subtype6_acc": 0.4751,
+        "binary_ds2_acc": 0.7303
+      },
+      "gaussian_blur_L5": {
+        "subtype6_acc": 0.3718,
+        "binary_ds2_acc": 0.7205
+      },
+      "gaussian_noise_L1": {
+        "subtype6_acc": 0.7436,
+        "binary_ds2_acc": 0.8032
+      },
+      "gaussian_noise_L3": {
+        "subtype6_acc": 0.6622,
+        "binary_ds2_acc": 0.7533
+      },
+      "gaussian_noise_L5": {
+        "subtype6_acc": 0.5225,
+        "binary_ds2_acc": 0.6719
+      },
+      "jpeg_compression_L1": {
+        "subtype6_acc": 0.7351,
+        "binary_ds2_acc": 0.7837
+      },
+      "jpeg_compression_L3": {
+        "subtype6_acc": 0.7363,
+        "binary_ds2_acc": 0.7752
+      },
+      "jpeg_compression_L5": {
+        "subtype6_acc": 0.6683,
+        "binary_ds2_acc": 0.7181
+      },
+      "illumination_L1": {
+        "subtype6_acc": 0.7412,
+        "binary_ds2_acc": 0.7995
+      },
+      "illumination_L3": {
+        "subtype6_acc": 0.712,
+        "binary_ds2_acc": 0.7752
+      },
+      "illumination_L5": {
+        "subtype6_acc": 0.6403,
+        "binary_ds2_acc": 0.7716
+      }
+    }
+  },
+  "eva02_hub_87.1M": {
+    "model": "eva02_hub_87.1M",
+    "efficiency": {
+      "params_m": 87.091,
+      "gmacs": 23.2971,
+      "latency_b1_ms": 19.7,
+      "latency_b32_ms": 228.24,
+      "throughput_b32_fps": 140.2,
+      "peak_vram_b32_mb": 724.5,
+      "ckpt_mb": 332.34
+    },
+    "clean_no_tta": {
+      "ds2_binary_acc": 0.8129,
+      "ds2_binary_auc": 0.8591,
+      "ds2_subtype6_acc": 0.7691,
+      "ds2_subtype6_f1": 0.7792,
+      "n_errors": 190
+    },
+    "xai_faithfulness": {
+      "insertion_auc_cam": 0.7718,
+      "insertion_auc_random": 0.5883,
+      "insertion_gain": 0.1835,
+      "deletion_auc_cam": 0.4019,
+      "deletion_auc_random": 0.5945,
+      "deletion_drop": 0.1926,
+      "top_confusion_pairs": [
+        {
+          "true": "OLP",
+          "pred": "Cancer",
+          "count": 40
+        },
+        {
+          "true": "Gum",
+          "pred": "Cancer",
+          "count": 22
+        },
+        {
+          "true": "OT",
+          "pred": "Cancer",
+          "count": 20
+        },
+        {
+          "true": "Cancer",
+          "pred": "OLP",
+          "count": 14
+        },
+        {
+          "true": "Cancer",
+          "pred": "OT",
+          "count": 14
+        }
+      ]
+    },
+    "corruption_robustness": {
+      "clean_L0": {
+        "subtype6_acc": 0.7691,
+        "binary_ds2_acc": 0.8129
+      },
+      "gaussian_blur_L1": {
+        "subtype6_acc": 0.7594,
+        "binary_ds2_acc": 0.8141
+      },
+      "gaussian_blur_L3": {
+        "subtype6_acc": 0.6865,
+        "binary_ds2_acc": 0.8202
+      },
+      "gaussian_blur_L5": {
+        "subtype6_acc": 0.5419,
+        "binary_ds2_acc": 0.7448
+      },
+      "gaussian_noise_L1": {
+        "subtype6_acc": 0.7691,
+        "binary_ds2_acc": 0.8117
+      },
+      "gaussian_noise_L3": {
+        "subtype6_acc": 0.7424,
+        "binary_ds2_acc": 0.8044
+      },
+      "gaussian_noise_L5": {
+        "subtype6_acc": 0.7242,
+        "binary_ds2_acc": 0.819
+      },
+      "jpeg_compression_L1": {
+        "subtype6_acc": 0.7667,
+        "binary_ds2_acc": 0.808
+      },
+      "jpeg_compression_L3": {
+        "subtype6_acc": 0.7509,
+        "binary_ds2_acc": 0.8007
+      },
+      "jpeg_compression_L5": {
+        "subtype6_acc": 0.7096,
+        "binary_ds2_acc": 0.8117
+      },
+      "illumination_L1": {
+        "subtype6_acc": 0.7631,
+        "binary_ds2_acc": 0.8068
+      },
+      "illumination_L3": {
+        "subtype6_acc": 0.7497,
+        "binary_ds2_acc": 0.8056
+      },
+      "illumination_L5": {
+        "subtype6_acc": 0.7643,
+        "binary_ds2_acc": 0.8348
+      }
+    }
+  }
+}

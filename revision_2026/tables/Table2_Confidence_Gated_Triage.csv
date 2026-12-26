@@ -1,0 +1,5 @@
+Target_Coverage,Actual_Cov_Bin_%,Binary_Acc_%,Specificity_%,FPR_%,False_Positives,Actual_Cov_Sub_%,Subtype6_Acc_%,Subtype6_MacroF1
+100% (No Deferral),100.0,82.75,86.00,14.00,83,100.0,77.89,0.7817
+80%,76.4,92.21,97.08,2.92,14,79.6,88.09,0.8806
+75%,72.4,93.46,97.88,2.12,10,73.9,90.79,0.9082
+70%,68.9,93.83,98.70,1.30,6,67.4,94.23,0.9431

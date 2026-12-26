@@ -1,0 +1,41 @@
+{
+  "families": {
+    "sub_only_eva02_base": {
+      "tag": "sub_only_eva02_base",
+      "wall_min": 57.16,
+      "oof_sub6_acc": 0.8083,
+      "oof_sub6_f1": 0.8035,
+      "test_sub6_acc": 0.7728,
+      "test_sub6_f1": 0.7733,
+      "test_orig_acc": 0.7822
+    },
+    "sub_only_dinov2_base": {
+      "tag": "sub_only_dinov2_base",
+      "wall_min": 32.38,
+      "oof_sub6_acc": 0.7925,
+      "oof_sub6_f1": 0.7883,
+      "test_sub6_acc": 0.7704,
+      "test_sub6_f1": 0.7806,
+      "test_orig_acc": 0.7624
+    }
+  },
+  "subtype_only_10model": {
+    "oof_sub6_acc": 0.8196,
+    "oof_sub6_f1": 0.8146,
+    "test_sub6_acc": 0.7861,
+    "test_sub6_f1": 0.7978,
+    "test_orig_acc": 0.7822
+  },
+  "paired_vs_v7_dual_head": {
+    "dual_head_sub6_acc": 0.7861,
+    "subtype_only_sub6_acc": 0.7861,
+    "delta_dual_minus_subonly": 0.0,
+    "boot_ci95": [
+      -0.0085,
+      0.0085
+    ],
+    "b10_dual_wins": 7,
+    "b01_subonly_wins": 7,
+    "mcnemar_p": 1.0
+  }
+}

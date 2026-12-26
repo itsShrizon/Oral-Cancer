@@ -1,0 +1,55 @@
+{
+  "per_seed": [
+    {
+      "seed": 42,
+      "params_m": 3.62,
+      "test_binary_acc": 0.7813,
+      "test_binary_auc": 0.8441,
+      "test_subtype6_acc": 0.7047,
+      "test_subtype6_macro_f1": 0.7098,
+      "test_orig_only_acc": 0.703
+    },
+    {
+      "seed": 123,
+      "params_m": 3.62,
+      "test_binary_acc": 0.7764,
+      "test_binary_auc": 0.8494,
+      "test_subtype6_acc": 0.7157,
+      "test_subtype6_macro_f1": 0.7135,
+      "test_orig_only_acc": 0.7129
+    },
+    {
+      "seed": 2024,
+      "params_m": 3.62,
+      "test_binary_acc": 0.825,
+      "test_binary_auc": 0.8605,
+      "test_subtype6_acc": 0.7521,
+      "test_subtype6_macro_f1": 0.751,
+      "test_orig_only_acc": 0.7426
+    },
+    {
+      "seed": 3407,
+      "params_m": 3.62,
+      "test_binary_acc": 0.791,
+      "test_binary_auc": 0.8381,
+      "test_subtype6_acc": 0.7205,
+      "test_subtype6_macro_f1": 0.7206,
+      "test_orig_only_acc": 0.7228
+    },
+    {
+      "seed": 7777,
+      "params_m": 3.62,
+      "test_binary_acc": 0.7959,
+      "test_binary_auc": 0.8585,
+      "test_subtype6_acc": 0.7242,
+      "test_subtype6_macro_f1": 0.715,
+      "test_orig_only_acc": 0.7129
+    }
+  ],
+  "mean_binary_acc": 0.7939,
+  "std_binary_acc": 0.019,
+  "mean_binary_auc": 0.8501,
+  "mean_subtype6_acc": 0.7234,
+  "std_subtype6_acc": 0.0176,
+  "mean_subtype6_f1": 0.722
+}

@@ -1,0 +1,9 @@
+Backbone_Family,Params_Per_Model,Total_Ensemble_Params,Folds,CV_Bin_%,CV_AUC,CV_Sub6_%,Test_N856_Bin_%,Test_N823_Bin_%,Test_Sub6_%,Test_F1,OrigOnly_%
+Large Dual Ensemble (EVA-L + DINO-L),305.31M avg,"3,053.06M (10 models)",5/5,92.16,0.9700,85.21,81.89,82.75,77.89,0.7817,78.22
+EVA-02-Large + HubV2,305.32M,"1,526.62M (5 models)",5/5,88.82,0.9558,83.51,82.71,83.23,79.10,0.7909,80.20
+DINOv2-Large + HubV2,305.29M,"1,526.43M (5 models)",5/5,89.13,0.9549,83.05,81.66,82.02,77.40,0.7844,77.23
+ConvNeXt-Large + HubV2,200.32M,"1,001.59M (5 models)",5/5,88.06,0.9253,80.59,79.79,80.07,75.82,0.7625,77.23
+SigLIP-SO400M + HubV2,429.56M,"2,147.79M (5 models)",5/5,88.58,0.9281,80.07,77.92,78.37,74.00,0.7526,74.26
+Base Dual Ensemble (EVA-B + DINO-B),87.08M avg,870.75M (10 models),5/5,89.70,0.9502,80.56,81.31,82.62,78.61,0.7986,80.20
+EVA-02-Base + HubV2,87.09M,435.45M (5 models),5/5,88.67,0.9294,80.59,80.72,80.80,77.04,0.7743,78.22
+DINOv2-Base + HubV2,87.06M,435.30M (5 models),5/5,88.06,0.9288,79.65,80.37,80.80,76.91,0.7822,77.23

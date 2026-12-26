@@ -1,0 +1,7 @@
+Architecture_Tier,Configuration,Total_Params,Bin_N823_Acc_%,Bin_AUC,Subtype6_Acc_%,Subtype6_MacroF1,OrigOnly_N101_Acc_%
+10-Model Foundation (Base Dual),Binary-Only Specialist,870.75M (10 models),79.10,0.8425,Single-task (Binary),Single-task (Binary),Single-task (Binary)
+10-Model Foundation (Base Dual),Subtype-Only (DS2-only),870.75M (10 models),Single-task (6-Class),Single-task (6-Class),78.61,0.7978,78.22
+10-Model Foundation (Base Dual),Dual-Head Multi-Task,870.75M (10 models),"82.62 (+3.52 pp, p=0.0017)",0.8792,"78.61 (Δ=0.00 pp, p=1.0)",0.7986,80.20 (+1.98 pp)
+Proposed-v2 B0 (5/5 Seeds),Binary-Only (5/5 seeds),4.79M (1 model),75.36 +/- 3.38,0.7382,Single-task (Binary),Single-task (Binary),Single-task (Binary)
+Proposed-v2 B0 (5/5 Seeds),Subtype-Only (5/5 seeds),4.79M (1 model),Single-task (6-Class),Single-task (6-Class),68.16 +/- 2.20,0.7003,67.33
+Proposed-v2 B0 (5/5 Seeds),Dual-Head Multi-Task (5/5),4.79M (1 model),76.43 +/- 2.24,0.7934,67.63 +/- 2.36,0.6918,67.92

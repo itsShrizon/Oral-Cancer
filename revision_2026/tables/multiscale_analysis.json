@@ -1,0 +1,186 @@
+{
+  "large_dual": {
+    "name": "Large Dual (EVA-02-L + DINOv2-L, 10 models)",
+    "members": [
+      "EVA-02-Large (304M)",
+      "DINOv2-Large (304M)"
+    ],
+    "alpha": 0.15000000000000002,
+    "thr": 0.53,
+    "cv": {
+      "bin_acc": 0.9216,
+      "bin_auc": 0.97,
+      "sub_acc": 0.8521,
+      "sub_f1": 0.8501
+    },
+    "test_856_all": {
+      "bin_acc": 0.8189,
+      "bin_auc": 0.8751
+    },
+    "test_823_ds2": {
+      "bin_acc_raw": 0.8214,
+      "bin_auc_raw": 0.8782,
+      "bin_acc_cal": 0.8275,
+      "bin_auc_cal": 0.8835,
+      "sub_acc": 0.7789,
+      "sub_f1": 0.7817,
+      "orig_only_acc": 0.7822
+    },
+    "triage": {
+      "80%": {
+        "cov_bin": 0.7643,
+        "bin_acc": 0.9221,
+        "spec": 0.9708,
+        "fpr": 0.0292,
+        "fp": 14,
+        "cov_sub": 0.7959,
+        "sub_acc": 0.8809,
+        "sub_f1": 0.8806
+      },
+      "75%": {
+        "cov_bin": 0.7242,
+        "bin_acc": 0.9346,
+        "spec": 0.9788,
+        "fpr": 0.0212,
+        "fp": 10,
+        "cov_sub": 0.7388,
+        "sub_acc": 0.9079,
+        "sub_f1": 0.9082
+      },
+      "70%": {
+        "cov_bin": 0.6889,
+        "bin_acc": 0.9383,
+        "spec": 0.987,
+        "fpr": 0.013,
+        "fp": 6,
+        "cov_sub": 0.6744,
+        "sub_acc": 0.9423,
+        "sub_f1": 0.9431
+      }
+    }
+  },
+  "multiscale_20model": {
+    "name": "Multi-Scale Dual (EVA-02-L + DINOv2-L + EVA-02-B + DINOv2-B, 20 models)",
+    "members": [
+      "EVA-02-Large (304M)",
+      "DINOv2-Large (304M)",
+      "EVA-02-Base (87M)",
+      "DINOv2-Base (87M)"
+    ],
+    "alpha": 0.35000000000000003,
+    "thr": 0.53,
+    "cv": {
+      "bin_acc": 0.918,
+      "bin_auc": 0.9695,
+      "sub_acc": 0.8411,
+      "sub_f1": 0.8357
+    },
+    "test_856_all": {
+      "bin_acc": 0.8131,
+      "bin_auc": 0.8757
+    },
+    "test_823_ds2": {
+      "bin_acc_raw": 0.8153,
+      "bin_auc_raw": 0.8781,
+      "bin_acc_cal": 0.8226,
+      "bin_auc_cal": 0.8857,
+      "sub_acc": 0.7728,
+      "sub_f1": 0.7815,
+      "orig_only_acc": 0.7822
+    },
+    "triage": {
+      "80%": {
+        "cov_bin": 0.7959,
+        "bin_acc": 0.9099,
+        "spec": 0.9525,
+        "fpr": 0.0475,
+        "fp": 23,
+        "cov_sub": 0.8141,
+        "sub_acc": 0.8567,
+        "sub_f1": 0.8566
+      },
+      "75%": {
+        "cov_bin": 0.729,
+        "bin_acc": 0.935,
+        "spec": 0.9826,
+        "fpr": 0.0174,
+        "fp": 8,
+        "cov_sub": 0.7448,
+        "sub_acc": 0.8842,
+        "sub_f1": 0.8825
+      },
+      "70%": {
+        "cov_bin": 0.6914,
+        "bin_acc": 0.9385,
+        "spec": 0.9866,
+        "fpr": 0.0134,
+        "fp": 6,
+        "cov_sub": 0.7011,
+        "sub_acc": 0.9099,
+        "sub_f1": 0.9077
+      }
+    }
+  },
+  "large_4family": {
+    "name": "Large 4-Family (20 models)",
+    "members": [
+      "EVA-02-Large (304M)",
+      "DINOv2-Large (304M)",
+      "ConvNeXt-Large (200M)",
+      "SigLIP-SO400M (400M)"
+    ],
+    "alpha": 0.45,
+    "thr": 0.6399999999999999,
+    "cv": {
+      "bin_acc": 0.9225,
+      "bin_auc": 0.9681,
+      "sub_acc": 0.843,
+      "sub_f1": 0.8373
+    },
+    "test_856_all": {
+      "bin_acc": 0.8002,
+      "bin_auc": 0.866
+    },
+    "test_823_ds2": {
+      "bin_acc_raw": 0.8019,
+      "bin_auc_raw": 0.8686,
+      "bin_acc_cal": 0.8117,
+      "bin_auc_cal": 0.8724,
+      "sub_acc": 0.7618,
+      "sub_f1": 0.7703,
+      "orig_only_acc": 0.7723
+    },
+    "triage": {
+      "80%": {
+        "cov_bin": 0.7388,
+        "bin_acc": 0.9128,
+        "spec": 0.9835,
+        "fpr": 0.0165,
+        "fp": 8,
+        "cov_sub": 0.8238,
+        "sub_acc": 0.851,
+        "sub_f1": 0.8498
+      },
+      "75%": {
+        "cov_bin": 0.6987,
+        "bin_acc": 0.913,
+        "spec": 0.9896,
+        "fpr": 0.0104,
+        "fp": 5,
+        "cov_sub": 0.7521,
+        "sub_acc": 0.8837,
+        "sub_f1": 0.8813
+      },
+      "70%": {
+        "cov_bin": 0.6403,
+        "bin_acc": 0.9165,
+        "spec": 1.0,
+        "fpr": 0.0,
+        "fp": 0,
+        "cov_sub": 0.6877,
+        "sub_acc": 0.9064,
+        "sub_f1": 0.9043
+      }
+    }
+  }
+}

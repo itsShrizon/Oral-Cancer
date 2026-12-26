@@ -1,0 +1,8 @@
+Evaluation_Metric,EVA02_HubV2_87.1M,KD_Student_3.62M
+Grad-CAM++ Insertion AUC (vs Random),"0.7718 (Rand 0.5883, +0.1835)","0.6448 (Rand 0.4777, +0.1671)"
+Grad-CAM++ Deletion AUC (vs Random),"0.4019 (Rand 0.5945, -0.1926)","0.3815 (Rand 0.4847, -0.1032)"
+Clean L0 (Bin / 6-Cls %),81.29% / 76.91%,79.22% / 74.00%
+Gaussian Blur L3 (Bin / 6-Cls %),82.02% / 68.65%,73.03% / 47.51%
+Gaussian Noise L3 (Bin / 6-Cls %),80.44% / 74.24%,75.33% / 66.22%
+JPEG Compression L3 (Bin / 6-Cls %),80.07% / 75.09%,77.52% / 73.63%
+Illumination Shift L3 (Bin / 6-Cls %),80.56% / 74.97%,77.52% / 71.20%

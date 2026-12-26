@@ -1,0 +1,17 @@
+Model,Params_Per_Model,Total_Deployed_Params,Bin_N856_Acc_%,Bin_N856_AUC,Bin_N823_Acc_%,Subtype6_Acc_%,Subtype6_MacroF1,OrigOnly_N101_Acc_%
+EVA-02-Large + HubV2 (5-Fold),305.32M,"1,526.62M (5 models)",82.71,0.8753,83.23,79.10,0.7909,80.20
+Base Dual Ensemble (10-Model),87.08M avg,870.75M (10 models),81.31,0.8676,82.62,78.61,0.7986,80.20
+Large Dual Ensemble (10-Model),305.31M avg,"3,053.06M (10 models)",81.89,0.8751,82.75,77.89,0.7817,78.22
+DINOv2-Large + HubV2 (5-Fold),305.29M,"1,526.43M (5 models)",81.66,0.8606,82.02,77.40,0.7844,77.23
+KD Student ConvNeXt-Atto+HubV2 (Base Dual OOF Teacher),3.62M,"3.62M (1 model, 240x smaller vs Base Dual)",78.74,0.8462,79.22,74.24,0.7449,73.27
+swin_t,28.31M,28.31M (1 model),79.21,0.8354,79.22,74.73,0.7596,74.26
+efficientnet_b0,5.32M,5.32M (1 model),78.74,0.8391,78.74,73.51,0.7464,72.28
+efficientnet_v2b2,10.13M,10.13M (1 model),80.96,0.8621,81.41,73.27,0.7348,73.27
+proposed_v2_pretrained,4.89M,4.89M (1 model),77.92,0.7886,78.01,72.30,0.7348,72.28
+convnext_tiny,28.61M,28.61M (1 model),75.58,0.7998,75.46,72.30,0.7358,70.30
+efficientnet_v2s,21.49M,21.49M (1 model),78.50,0.8375,78.37,72.05,0.7334,71.29
+densenet121,8.01M,8.01M (1 model),80.26,0.8317,80.07,71.69,0.7143,72.28
+efficientnet_v2b3,14.40M,14.40M (1 model),81.66,0.8222,82.14,70.72,0.7109,73.27
+inception_v3,23.89M,23.89M (1 model),76.87,0.8484,76.91,70.60,0.7115,70.30
+hub_v1_full,4.90M,4.90M (1 model),77.80,0.8038,78.37,68.77,0.7039,70.30
+resnet50,25.61M,25.61M (1 model),74.53,0.7829,74.97,66.59,0.6736,66.34
